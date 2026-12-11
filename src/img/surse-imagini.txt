@@ -11,3 +11,7 @@ creanga.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Ion_Creang
 cuza.jpg - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Alexandru_Ioan_Cuza_colorizat.jpg
 alecsandri.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Constantin_Daniel_Stahi_-_Portretul_lui_Vasile_Alecsandri.jpg
 istorie.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Jassy_(Iasi)-Strada_Mare_(J.Rey,_1845).jpg
+teatrul.jpg - CC BY-SA 4.0 - autor: Ionut Ignat - https://commons.wikimedia.org/wiki/File:Teatrul_National_Iasi_-_vedere_din_fata.jpg
+universitatea.jpg - CC BY-SA 3.0 - autor: Sokoljan - https://commons.wikimedia.org/wiki/File:Iasi_univ_fasada_DSCN7983.JPG
+gradina_botanica.jpg - CC BY-SA 4.0 - autor: Cezar Suceveanu - https://commons.wikimedia.org/wiki/File:Gradina_Botanica_din_Iasi_-_lacul22.JPG
+golia.jpg - CC BY-SA 4.0 - autor: geomcrae - https://commons.wikimedia.org/wiki/File:Biserica_Manastirii_Golia,_Iasi.JPG
