@@ -21,3 +21,6 @@ output/*
 
 .DS_Store
 Thumbs.db
+
+# Class site has its own git repo (GitHub Pages)
+clasa-a-VIII-a/
