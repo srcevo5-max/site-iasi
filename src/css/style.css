@@ -229,6 +229,20 @@ section.alt { background: var(--paper); }
 }
 .timeline .year { font-family: var(--serif); font-weight: 700; color: var(--wine); font-size: 1.15rem; }
 
+/* Photos */
+.photo { margin: 0; }
+.photo img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); object-fit: cover; }
+.photo figcaption { font-size: .9rem; color: var(--muted); margin-top: .5rem; text-align: center; }
+.photo.wide img { aspect-ratio: 21 / 9; }
+.card-img { width: calc(100% + 3rem); margin: -1.5rem -1.5rem 1rem; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px 8px 0 0; }
+.hill-detail .photo { margin-top: 1rem; max-width: 520px; }
+.hill-detail .photo img { aspect-ratio: 4 / 3; }
+.timeline .photos { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: .6rem; }
+.timeline .photo { width: 220px; }
+.timeline .photo img { aspect-ratio: 3 / 4; }
+.timeline .photo.landscape { width: 340px; }
+.timeline .photo.landscape img { aspect-ratio: 4 / 3; }
+
 /* Quote */
 blockquote {
   font-family: var(--serif);
