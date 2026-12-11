@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Iași – orașul celor șapte coline: istorie, coline, monumente și cultură.">
+  <title>Iași – orașul celor șapte coline</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Iași <span>·</span> 7 coline</a>
+      <button class="nav-toggle" aria-label="Meniu" aria-expanded="false">☰</button>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html" aria-current="page">Acasă</a></li>
+          <li><a href="coline.html">Cele șapte coline</a></li>
+          <li><a href="obiective.html">Obiective</a></li>
+          <li><a href="istorie.html">Istorie</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Iași – orașul celor șapte coline</h1>
+        <p class="lead">Asemenea Romei, Iașul se întinde pe șapte dealuri. Vechea capitală a Moldovei este orașul primei universități moderne din România, al Junimii și al lui Eminescu.</p>
+        <a class="btn" href="coline.html">Descoperă colinele</a>
+        <a class="btn outline" href="obiective.html">Ce poți vizita</a>
+
+        <div class="panorama">
+          <svg viewBox="0 0 1000 260" role="group" aria-label="Panorama celor șapte coline ale Iașului">
+            <circle cx="850" cy="60" r="34" fill="#f2c14e" opacity=".85"/>
+            <path class="hill" tabindex="0" role="button" aria-pressed="false" fill="#8fae6b" data-id="copou" data-name="Copou"
+              data-desc="Dealul universității, al Parcului Copou și al Teiului lui Eminescu."
+              d="M-30,260 C20,260 30,140 80,140 C130,140 140,260 190,260 Z"/>
+            <path class="hill" tabindex="0" role="button" aria-pressed="false" fill="#6f9152" data-id="breazu" data-name="Breazu"
+              data-desc="Dealul din nordul orașului, cu livezi și priveliști largi asupra Iașului."
+              d="M110,260 C160,260 170,150 220,150 C270,150 280,260 330,260 Z"/>
+            <path class="hill" tabindex="0" role="button" aria-pressed="false" fill="#8fae6b" data-id="sorogari" data-name="Șorogari"
+              data-desc="Colina din est, la poalele căreia se află Mănăstirea Aroneanu."
+              d="M250,260 C300,260 310,135 360,135 C410,135 420,260 470,260 Z"/>
+            <path class="hill" tabindex="0" role="button" aria-pressed="false" fill="#557a3e" data-id="repedea" data-name="Repedea"
+              data-desc="Cel mai înalt deal din jurul Iașului, cu o rezervație paleontologică."
+              d="M390,260 C440,260 450,85 500,85 C550,85 560,260 610,260 Z"/>
+            <path class="hill" tabindex="0" role="button" aria-pressed="false" fill="#6f9152" data-id="bucium" data-name="Bucium"
+              data-desc="Dealul viilor – podgoria Bucium este cunoscută de secole."
+              d="M530,260 C580,260 590,110 640,110 C690,110 700,260 750,260 Z"/>
+            <path class="hill" tabindex="0" role="button" aria-pressed="false" fill="#8fae6b" data-id="galata" data-name="Galata"
+              data-desc="Colina Mănăstirii Galata, ctitorită de Petru Șchiopul în secolul al XVI-lea."
+              d="M670,260 C720,260 730,145 780,145 C830,145 840,260 890,260 Z"/>
+            <path class="hill" tabindex="0" role="button" aria-pressed="false" fill="#6f9152" data-id="cetatuia" data-name="Cetățuia"
+              data-desc="Dealul Mănăstirii Cetățuia, ctitoria lui Gheorghe Duca, cu ziduri ca de cetate."
+              d="M810,260 C860,260 870,130 920,130 C970,130 980,260 1030,260 Z"/>
+            <text x="80" y="128" text-anchor="middle">Copou</text>
+            <text x="220" y="138" text-anchor="middle">Breazu</text>
+            <text x="360" y="123" text-anchor="middle">Șorogari</text>
+            <text x="500" y="73" text-anchor="middle">Repedea</text>
+            <text x="640" y="98" text-anchor="middle">Bucium</text>
+            <text x="780" y="133" text-anchor="middle">Galata</text>
+            <text x="920" y="118" text-anchor="middle">Cetățuia</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container" style="text-align:center">
+        <h2>Alege o colină</h2>
+        <p class="section-intro" style="margin-inline:auto">Apasă pe un deal din panorama de mai sus.</p>
+        <div class="hill-info" id="hill-info" aria-live="polite">
+          <h3>Șapte coline, o singură poveste</h3>
+          <p>Fiecare deal are povestea lui: mănăstiri-cetate, vii vechi, parcuri și priveliști asupra văii Bahluiului.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <h2>Iașul în câteva cifre</h2>
+        <div class="facts reveal">
+          <div class="fact"><strong>7</strong><span>coline, ca la Roma</span></div>
+          <div class="fact"><strong>1860</strong><span>prima universitate modernă din România</span></div>
+          <div class="fact"><strong>~300</strong><span>de ani capitala Moldovei</span></div>
+          <div class="fact"><strong>1856</strong><span>cea mai veche grădină botanică din țară</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>De ce să vizitezi Iașul</h2>
+        <div class="grid">
+          <article class="card reveal">
+            <div class="icon">⛪</div>
+            <h3>Monumente</h3>
+            <p>Palatul Culturii, Biserica Trei Ierarhi și Mitropolia Moldovei sunt doar începutul.</p>
+            <a href="obiective.html">Vezi obiectivele →</a>
+          </article>
+          <article class="card reveal">
+            <div class="icon">📜</div>
+            <h3>Istorie</h3>
+            <p>Capitala Moldovei, orașul Micii Uniri și capitala României în Primul Război Mondial.</p>
+            <a href="istorie.html">Citește istoria →</a>
+          </article>
+          <article class="card reveal">
+            <div class="icon">🌳</div>
+            <h3>Natură</h3>
+            <p>Parcul Copou, Grădina Botanică și dealurile cu vii oferă aer și priveliști.</p>
+            <a href="coline.html">Explorează colinele →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <blockquote class="reveal">
+          „Iașii sunt o carte deschisă a trecutului nostru.”
+          <cite>– vorbă ieșeană</cite>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Iași – orașul celor șapte coline · Proiect realizat în Visual Studio Code</p>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Înapoi sus">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

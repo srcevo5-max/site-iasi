@@ -1,0 +1,4 @@
+# Decizii
+
+| Data | Decizie | Motiv |
+|------|---------|-------|
