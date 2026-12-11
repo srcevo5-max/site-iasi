@@ -102,10 +102,28 @@ h3 { font-size: 1.25rem; margin: 0 0 .4em; }
 /* Hero */
 .hero {
   background: linear-gradient(180deg, #f3dcc0 0%, #f8ead6 55%, var(--cream) 100%);
-  padding: 4rem 0 0;
+  padding: 3rem 0 3.5rem;
   text-align: center;
   overflow: hidden;
 }
+.hero .panorama { margin-top: 1rem; }
+
+/* Home hero with the Palace of Culture photo as background */
+.hero-photo {
+  min-height: min(78vh, 640px);
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--cream);
+  background:
+    linear-gradient(180deg, rgba(42, 20, 25, .35) 0%, rgba(42, 20, 25, .65) 100%),
+    url("../img/iasi.jpg") center / cover no-repeat;
+}
+.hero-photo h1 { color: #fff; text-shadow: 0 2px 12px rgba(0, 0, 0, .5); }
+.hero-photo p.lead { font-size: 1.2rem; max-width: 680px; margin: 0 auto 1.5rem; text-shadow: 0 1px 8px rgba(0, 0, 0, .6); }
+.hero-photo .btn { margin: .3rem; }
+.hero-photo .btn.outline { color: #fff; border-color: #fff; }
+.hero-photo .btn.outline:hover { background: #fff; color: var(--wine-dark); }
 .hero p.lead { font-size: 1.2rem; color: var(--muted); max-width: 680px; margin: 0 auto 1.5rem; }
 .hero .btn { margin: .3rem; }
 
